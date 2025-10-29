@@ -1,0 +1,104 @@
+/* 颜色变量 */
+
+/* 文字基本颜色 */
+$oh-text-normal: #000;
+$oh-text-disabled: #808080;
+$oh-text-gray: #666;
+$oh-text-light-gray: #A0A0A0;
+$oh-text-info: #6B6E6E;
+$oh-text-error: #B42318;
+$oh-text-primary: #2367C7;
+$oh-text-success: #4cd964;
+$oh-text-warning: #FFA500;
+
+/* 背景颜色 */
+$oh-background-normal: #ffffff;
+$oh-background-disabled: #E5E5E5;
+$oh-background-gray: #f5f5f5;
+$oh-background-error: #dd524d;
+$oh-background-primary: #B42318; 
+$oh-background-success: #07C060;
+$oh-background-warning: #fbe4c8;
+
+$oh-background-light-gray: #F7F7F7;
+$oh-background-light-primary: #40A9FF; 
+$oh-background-mask: rgba(0, 0, 0, 0.4); //遮罩颜色
+
+/* 边框颜色 */
+$oh-border-normal: #f1f1f1;
+$oh-border-disabled: #ccc;
+$oh-border-gray: #6B6E6E;
+$oh-border-light: #e3e3e3;
+$oh-border-primary: #2367C7;
+$oh-border-warning: #FFA500;
+
+
+/* 尺寸变量 */
+
+/* 文字尺寸 */
+$oh-font-size-small: 24rpx;
+$oh-font-size-medium: 28rpx;
+$oh-font-size-normal: 32rpx;
+$oh-font-size-large: 12rpx;
+
+/* 头像尺寸 */
+$oh-avatar-normal: 120rpx;
+$oh-avatar-small: 80rpx;
+$oh-avatar-medium: 100rpx;
+$oh-avatar-large: 200rpx;
+
+/* 图片尺寸 */
+$oh-image-normal: 150rpx;
+$oh-image-small: 150rpx;
+$oh-image-medium: 100rpx;
+$oh-image-large: 200rpx;
+
+/* Border Radius */
+$oh-avatar-radius: 18%;
+$oh-border-radius-normal: 20rpx;
+$oh-border-radius-small: 14rpx;
+$oh-border-radius-lg: 6px;
+$oh-border-radius-circle: 50%;
+
+/* 间距 */
+$oh-padding-normal: 30rpx;
+$oh-padding-small: 20rpx;
+$oh-padding-large: 40rpx;
+
+$uni-spacing-row-sm: 5px;
+$uni-spacing-row-base: 10px;
+$uni-spacing-row-lg: 15px;
+
+/* 垂直间距 */
+$uni-spacing-col-sm: 4px;
+$uni-spacing-col-base: 8px;
+$uni-spacing-col-lg: 12px;
+
+/* 透明度 */
+$oh-opacity-disabled: 0.8; // 组件禁用态的透明度
+
+/* 消息界面相关样式 */
+$oh-chat-backgorund: white;
+$oh-message-revi-bgc: #EDEDED; 
+$oh-message-send-bgc: #97EC6A; 
+$oh-message-send-btn: #07C060; 
+
+/* 商品界面相关样式 */
+$oh-goods-price-color: #F75726;
+$oh-goods-price-font-size: 36rpx;
+
+/* 文章场景相关 */
+$uni-color-title: #2C405A; // 文章标题颜色
+$uni-font-size-title:20px;
+$uni-color-subtitle: #555555; // 二级标题颜色
+$uni-font-size-subtitle:26px;
+$uni-color-paragraph: #3F536E; // 文章段落颜色
+$uni-font-size-paragraph:15px;
+
+// 单行省略号
+.ellipsis {
+  word-break: break-all;
+  white-space: nowrap; 
+  overflow: hidden;    
+  text-overflow: ellipsis; 
+}
